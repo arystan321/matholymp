@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Олимпиадная математика · 5–6 класс · Силлабус</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#faf9f6;
+    --ink:#141414;
+    --ink-soft:#5e5d57;
+    --rule:#dcdad2;
+    --rule-strong:#141414;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Inter', system-ui, sans-serif;
+    font-size:16px;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  a:focus-visible, button:focus-visible{ outline:2px solid var(--ink); outline-offset:3px; }
+
+  .wrap{ max-width:760px; margin:0 auto; padding:0 28px; }
+
+  /* ---------- header ---------- */
+  header.hero{ padding:72px 0 40px; border-bottom:1px solid var(--rule); }
+  .eyebrow{
+    font-family:'JetBrains Mono', monospace;
+    font-size:12px; letter-spacing:.14em; text-transform:uppercase;
+    color:var(--ink-soft); margin:0 0 22px;
+  }
+  h1{
+    font-family:'Fraunces', serif; font-weight:600;
+    font-size:clamp(38px, 7vw, 58px); line-height:1.04;
+    letter-spacing:-0.01em; margin:0 0 6px;
+  }
+  h1 .sub{
+    display:block; font-weight:300; font-style:italic;
+    font-size:0.46em; color:var(--ink-soft); margin-top:10px;
+  }
+  .lede{ max-width:54ch; margin:26px 0 36px; font-size:17px; color:#33322d; }
+  .meta-row{ display:flex; flex-wrap:wrap; gap:10px; }
+  .chip{
+    font-family:'JetBrains Mono', monospace; font-size:12.5px;
+    border:1px solid var(--rule); border-radius:3px;
+    padding:7px 12px; color:var(--ink-soft); background:#fff;
+  }
+  .chip b{ color:var(--ink); font-weight:600; }
+
+  .section-head{ padding:54px 0 20px; }
+  .section-head .num{
+    font-family:'JetBrains Mono', monospace; font-size:12px;
+    color:var(--ink-soft); letter-spacing:.1em;
+  }
+  .section-head h2{
+    font-family:'Fraunces', serif; font-weight:600; font-size:28px; margin:8px 0 0;
+  }
+
+  /* ---------- table ---------- */
+  table.syllabus{
+    width:100%;
+    border-collapse:collapse;
+    margin-bottom:60px;
+  }
+
+  .block-row th{
+    text-align:left;
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    font-style:italic;
+    font-size:18px;
+    color:var(--ink);
+    padding:30px 0 10px;
+    border-bottom:1px solid var(--rule-strong);
+  }
+  .block-row:first-child th{ padding-top:0; }
+
+  tr.topic-row td{
+    padding:13px 0;
+    border-bottom:1px solid var(--rule);
+    vertical-align:baseline;
+  }
+  tr.topic-row:hover td{ background:rgba(20,20,20,0.025); }
+
+  .col-num{
+    font-family:'JetBrains Mono', monospace;
+    font-size:12.5px;
+    color:var(--ink-soft);
+    width:46px;
+    white-space:nowrap;
+    padding-right:14px !important;
+  }
+  .col-topic{ font-size:15.5px; }
+
+  /* ---------- stats footer ---------- */
+  .stats{
+    border-top:1px solid var(--rule);
+    padding:34px 0;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+  }
+  .stat .n{ font-family:'Fraunces', serif; font-weight:600; font-size:34px; }
+  .stat .l{ font-family:'JetBrains Mono', monospace; font-size:11px; color:var(--ink-soft); letter-spacing:.04em; }
+  @media (max-width:560px){ .stats{ grid-template-columns:1fr 1fr; } }
+
+  footer{
+    padding:30px 0 70px;
+    color:var(--ink-soft);
+    font-size:13px;
+    border-top:1px solid var(--rule);
+  }
+  footer p{ margin:0 0 6px; }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <header class="hero">
+    <p class="eyebrow">Силлабус курса</p>
+    <h1>Олимпиадная<br>математика
+      <span class="sub">программа для 5–6 классов</span>
+    </h1>
+    <p class="lede">
+      Годовой курс подготовки к математическим олимпиадам: от логики и арифметики
+      до комбинаторики, геометрии и методов доказательства.
+    </p>
+    <div class="meta-row">
+      <span class="chip">Уровень: <b>5–6 класс</b></span>
+      <span class="chip">Блоков: <b>10</b></span>
+      <span class="chip">Тем: <b>40</b></span>
+    </div>
+  </header>
+
+  <section class="section-head">
+    <p class="num">01</p>
+    <h2>Программа курса</h2>
+  </section>
+
+  <table class="syllabus">
+    <tbody>
+
+      <tr class="block-row"><th colspan="2">Логика и рассуждения</th></tr>
+      <tr class="topic-row"><td class="col-num">01</td><td class="col-topic">Логические задачи и рассуждение «от противного»</td></tr>
+      <tr class="topic-row"><td class="col-num">02</td><td class="col-topic">Задачи-шутки и нестандартные формулировки</td></tr>
+      <tr class="topic-row"><td class="col-num">03</td><td class="col-topic">Принцип перебора: разбор случаев</td></tr>
+      <tr class="topic-row"><td class="col-num">04</td><td class="col-topic">Знакомство с форматом олимпиад</td></tr>
+
+      <tr class="block-row"><th colspan="2">Делимость и числа</th></tr>
+      <tr class="topic-row"><td class="col-num">05</td><td class="col-topic">Признаки делимости на 2, 3, 4, 5, 9, 11</td></tr>
+      <tr class="topic-row"><td class="col-num">06</td><td class="col-topic">Простые и составные числа, разложение на множители</td></tr>
+      <tr class="topic-row"><td class="col-num">07</td><td class="col-topic">НОД и НОК: практические приёмы</td></tr>
+      <tr class="topic-row"><td class="col-num">08</td><td class="col-topic">Остатки от деления</td></tr>
+
+      <tr class="block-row"><th colspan="2">Чётность и принцип Дирихле</th></tr>
+      <tr class="topic-row"><td class="col-num">09</td><td class="col-topic">Чётность и нечётность как метод доказательства</td></tr>
+      <tr class="topic-row"><td class="col-num">10</td><td class="col-topic">Принцип Дирихле: «ящики и кролики»</td></tr>
+      <tr class="topic-row"><td class="col-num">11</td><td class="col-topic">Инварианты — что не меняется в задаче</td></tr>
+      <tr class="topic-row"><td class="col-num">12</td><td class="col-topic">Тренировочная олимпиада</td></tr>
+
+      <tr class="block-row"><th colspan="2">Комбинаторика и графы</th></tr>
+      <tr class="topic-row"><td class="col-num">13</td><td class="col-topic">Правила суммы и произведения</td></tr>
+      <tr class="topic-row"><td class="col-num">14</td><td class="col-topic">Перестановки и простые сочетания</td></tr>
+      <tr class="topic-row"><td class="col-num">15</td><td class="col-topic">Графы: вершины, рёбра, степень вершины</td></tr>
+      <tr class="topic-row"><td class="col-num">16</td><td class="col-topic">Командный турнир</td></tr>
+
+      <tr class="block-row"><th colspan="2">Текстовые задачи</th></tr>
+      <tr class="topic-row"><td class="col-num">17</td><td class="col-topic">Задачи на движение: навстречу, вдогонку, по реке</td></tr>
+      <tr class="topic-row"><td class="col-num">18</td><td class="col-topic">Задачи на совместную работу</td></tr>
+      <tr class="topic-row"><td class="col-num">19</td><td class="col-topic">Задачи на части, доли и проценты</td></tr>
+      <tr class="topic-row"><td class="col-num">20</td><td class="col-topic">Уравнения вместо перебора</td></tr>
+
+      <tr class="block-row"><th colspan="2">Геометрия и конструктивные задачи</th></tr>
+      <tr class="topic-row"><td class="col-num">21</td><td class="col-topic">Площадь и периметр в нестандартных задачах</td></tr>
+      <tr class="topic-row"><td class="col-num">22</td><td class="col-topic">Разрезание и перекраивание фигур</td></tr>
+      <tr class="topic-row"><td class="col-num">23</td><td class="col-topic">Танграм, пентамино и геометрические головоломки</td></tr>
+      <tr class="topic-row"><td class="col-num">24</td><td class="col-topic">Тренировочная олимпиада</td></tr>
+
+      <tr class="block-row"><th colspan="2">Взвешивания, переливания, игры</th></tr>
+      <tr class="topic-row"><td class="col-num">25</td><td class="col-topic">Задачи на взвешивания, поиск фальшивой монеты</td></tr>
+      <tr class="topic-row"><td class="col-num">26</td><td class="col-topic">Задачи на переливания</td></tr>
+      <tr class="topic-row"><td class="col-num">27</td><td class="col-topic">Игры на двоих с выигрышной стратегией</td></tr>
+      <tr class="topic-row"><td class="col-num">28</td><td class="col-topic">Магические квадраты и числовые ребусы</td></tr>
+
+      <tr class="block-row"><th colspan="2">Методы доказательства: оценка и пример, индукция</th></tr>
+      <tr class="topic-row"><td class="col-num">29</td><td class="col-topic">Метод «оценка + пример»: доказательство наибольшего и наименьшего значения</td></tr>
+      <tr class="topic-row"><td class="col-num">30</td><td class="col-topic">Разбор задач на оценку и пример</td></tr>
+      <tr class="topic-row"><td class="col-num">31</td><td class="col-topic">Метод математической индукции: база и шаг</td></tr>
+      <tr class="topic-row"><td class="col-num">32</td><td class="col-topic">Индукция в числовых и комбинаторных задачах</td></tr>
+
+      <tr class="block-row"><th colspan="2">Подготовка к финалу</th></tr>
+      <tr class="topic-row"><td class="col-num">33</td><td class="col-topic">Разбор задач прошлых олимпиад</td></tr>
+      <tr class="topic-row"><td class="col-num">34</td><td class="col-topic">Смешанные задачи повышенной сложности</td></tr>
+      <tr class="topic-row"><td class="col-num">35</td><td class="col-topic">Как оформить решение, чтобы его засчитали</td></tr>
+      <tr class="topic-row"><td class="col-num">36</td><td class="col-topic">Пробный тур в формате настоящей олимпиады</td></tr>
+
+      <tr class="block-row"><th colspan="2">Итоги года</th></tr>
+      <tr class="topic-row"><td class="col-num">37</td><td class="col-topic">Итоговая олимпиада курса</td></tr>
+      <tr class="topic-row"><td class="col-num">38</td><td class="col-topic">Индивидуальный разбор ошибок</td></tr>
+      <tr class="topic-row"><td class="col-num">39</td><td class="col-topic">Летние задачи «на подумать»</td></tr>
+      <tr class="topic-row"><td class="col-num">40</td><td class="col-topic">Подведение итогов года</td></tr>
+
+    </tbody>
+  </table>
+
+  <div class="stats">
+    <div class="stat"><div class="n">10</div><div class="l">БЛОКОВ</div></div>
+    <div class="stat"><div class="n">40</div><div class="l">ТЕМ</div></div>
+    <div class="stat"><div class="n">2</div><div class="l">ТРЕНИРОВОЧНЫХ ТУРА</div></div>
+    <div class="stat"><div class="n">1</div><div class="l">ИТОГОВАЯ ОЛИМПИАДА</div></div>
+  </div>
+
+  <footer>
+    <p>* Порядок тем может меняться в зависимости от темпа группы.</p>
+  </footer>
+
+</div>
+</body>
+</html>
